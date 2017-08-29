@@ -5,6 +5,9 @@
 <br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Hospital%20Management%20Class%20Diagram.jpg">
+<br>
+<br>
+<h4>2) Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph</h4>
 
 
 
