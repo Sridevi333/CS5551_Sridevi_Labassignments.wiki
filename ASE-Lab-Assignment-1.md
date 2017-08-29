@@ -3,6 +3,8 @@
 
 <p>A  person  could  be  associated  with  different  Hospitalsand  a  Hospital could employ multiple persons serving in different teams. Patient is a person with id and a patient’s diagnosis record with hospital admission date. Ward is a division of a hospital or a suite of rooms shared by patients who need a similar kind of care. In a hospital, there are a number of wards, each of which may be empty or have on it one or  more  patients.  Each  ward  has  a  unique  name.  The  doctors  in  the  hospital  are organized into teams (also called firms). Each team has a unique name or code (e.g. Orthopaedics  or  Pediatrics)  and  is  headed  by  a  consultant  doctor  or  an  attending physician.</p>
 
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Hospital%20Management%20Class%20Diagram.jpg">
+
 
 
 
