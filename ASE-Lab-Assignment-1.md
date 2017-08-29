@@ -7,7 +7,7 @@
 <br>
 <br>
 <h4>2) Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph</h4>
-<img src="
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Milestones.jpg">
 
 
 
