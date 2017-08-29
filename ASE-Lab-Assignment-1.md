@@ -11,6 +11,9 @@
 <li>Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. </li>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Milestones.jpg">
+<li>Under each milestone 5 tasks are created.</li>
+
+<li>For each milestone burndown chart is generated which represents the work that is left verses time based on number of issues and its Story Points.</li>
 
 
 
