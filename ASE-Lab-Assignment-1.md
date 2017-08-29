@@ -1,2 +1,2 @@
-<middle><h1>LAB ASSIGNMENT 1</h1></middle>
+<p align="center"><h1>LAB ASSIGNMENT 1</h1></p>
 
