@@ -1,4 +1,4 @@
-<p text align="center"><h1>LAB ASSIGNMENT 1</h2>
+<p text align="center"><h1>Hospital Management</h2>
 <h4>1) UML Class diagram for Hospital Management</h4>
 
 <p>A  person  could  be  associated  with  different Hospitals and  a  Hospital could employ multiple persons serving in different teams. Patient is a person with id and a patient’s diagnosis record with hospital admission date. Ward is a division of a hospital or a suite of rooms shared by patients who need a similar kind of care. In a hospital, there are a number of wards, each of which may be empty or have on it one or  more  patients.  Each  ward  has  a  unique  name.  The  doctors  in  the  hospital  are organized into teams (also called firms). Each team has a unique name or code (e.g. Orthopedics  or  Pediatrics)  and  is  headed  by  a  consultant  doctor  or  an  attending physician.</p>
