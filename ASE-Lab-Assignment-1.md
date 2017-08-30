@@ -13,7 +13,7 @@
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Milestones.jpg">
 <li>Under each milestone 5 tasks are created.</li>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Board.jpg">
-<li>For each milestone burndown chart is generated which represents the status of issues and Story points based on time.</li>
+<li>For each milestone burndown chart is generated which represents the status of issues, Story points and time limit.</li>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration1%20Graph.jpg">
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration2%20Graph.jpg">
