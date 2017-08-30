@@ -19,10 +19,11 @@
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration2%20Graph.jpg">
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration3%20Graph.jpg">
 <br>
-<h4>30 Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine.</h4>
+<h4>3) Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine.</h4>
 <li> A repository with name CS5551_Sridevi_Labassignments is created in remote GitHub</li>
 <li> Two Directories Source and Documentation are created in remote GitHub</li>
-<li> Local windows GitHub is cloned to remote GitHub</li>
+<li> Then local windows GitHub is cloned to remote GitHub</li>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Cloning.jpg">
 </ul>
 
