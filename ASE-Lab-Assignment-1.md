@@ -8,17 +8,22 @@
 <br>
 <h4>2) Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph</h4>
 <ul>
-<li>Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. </li>
+<li>Under CS5551_Sridevi_Labassignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. </li>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Milestones.jpg">
 <li>Under each milestone 5 tasks are created.</li>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Board.jpg">
-<li>For each milestone burndown chart is generated which represents the work that is left verses time based on number of issues and its Story Points.</li>
+<li>For each milestone burndown chart is generated which represents the status of issues and Story points based on time.</li>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration1%20Graph.jpg">
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration2%20Graph.jpg">
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab1%20Assignment/Documentation/Images/Iteration3%20Graph.jpg">
-
+<br>
+<h4>Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine.</h4>
+<li> A repository with name CS5551_Sridevi_Labassignments is created in remote GitHub</li>
+<li> Two Directories Source and Documentation are created in remote GitHub</li>
+<li> Local windows GitHub is cloned to remote GitHub</li>
+<img src="
 
 
 
