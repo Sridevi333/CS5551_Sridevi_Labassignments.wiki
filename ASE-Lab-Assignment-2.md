@@ -17,6 +17,7 @@ The main objective of this assignment is to provide an idea of how to create sta
 <h4>Home:</h4> Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.
 •	The below is the welcome page of the web application where the user can either Login/Register
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/welcome.jpg">
 •	Once the user clicks on login button the page is redirected to below login page, where the user can enter username and password to sign in.
 <br>
