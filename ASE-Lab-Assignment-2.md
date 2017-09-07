@@ -21,31 +21,41 @@ The main objective of this assignment is to provide an idea of how to create sta
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/welcome.jpg">
 •	Once the user clicks on login button the page is redirected to below login page, where the user can enter username and password to sign in.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Login.jpg">
 •	If the user has not entered username and password then validation will be thrown to user to enter all the mandatory fields.
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Login%20Validation.jpg">
 •	If the user is not yet registered then user has to click either Click here to register link in login page or Register button in Welcome page, then the user will be redirected to registration page.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Register.jpg">
 •	If the user has not entered all the details in registration page then validation will be thrown to user to enter all the mandatory fields.
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Register%20Validation.jpg">
 •	Once the user fills all the valid details and clicks on Sign me Up! then the user is redirected to login page.
 •	LocalStorage is used to store username and password details.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/local%20storage.jpg">
 •	Once the user click Sign In button in login page after filling valid username and password, he will be redirected to below home page. Here user can enter a location to fetch traffic details.
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Home.jpg">
 •	Search Location field is auto populated.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Auto%20complete.jpg">
 •	In the home page when a location is selected the traffic routes are displayed in map.
+<br>
 <br>
 https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Traffic%20Routing.jpg
 •	Finally quality check of JavaScript files is performed in JSLint.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/JsLint.jpg">
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/JsLint2.jpg">
