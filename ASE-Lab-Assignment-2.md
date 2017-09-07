@@ -15,6 +15,7 @@ The main objective of this assignment is to provide an idea of how to create sta
 <h4>Login:</h4> Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page.
 <h4>Register:</h4> Should have a form to take basic information from the user.
 <h4>Home:</h4> Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.
+<br>
 •	The below is the welcome page of the web application where the user can either Login/Register
 <br>
 <br>
@@ -36,6 +37,7 @@ The main objective of this assignment is to provide an idea of how to create sta
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Register%20Validation.jpg">
 •	Once the user fills all the valid details and clicks on Sign me Up! then the user is redirected to login page.
+<br>
 •	LocalStorage is used to store username and password details.
 <br>
 <br>
@@ -51,7 +53,7 @@ The main objective of this assignment is to provide an idea of how to create sta
 •	In the home page when a location is selected the traffic routes are displayed in map.
 <br>
 <br>
-https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Traffic%20Routing.jpg
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%202/Documentation/Images/Traffic%20Routing.jpg">
 •	Finally quality check of JavaScript files is performed in JSLint.
 <br>
 <br>
