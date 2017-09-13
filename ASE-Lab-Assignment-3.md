@@ -11,6 +11,23 @@ The main aim of this tutorial is to allow user to access application with Social
 WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, JLint, Bootstrap.
 
 <h4>1.Create Wireframes for welcome, Login/Register and Home Pages using Creately</h4>
-<h4>* Welcome Page:</h4>
+<h4>• Welcome Page:</h4>
 This is the wireframe for welcome page from where user can either Login/Register(if new user). 
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/WF%20welcome.jpg">
+<h4>• Login/Register Page:</h4>
+This is the wireframe for Login and Registration page. In this page user can login by giving Username and Password or by using social Logins such as google and facebook. Also new users can register by providing respective details.
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/WF%20Login.jpg">
+<h4>• Home Page:</h4>
+This is the wireframe for home page in which user can enter a search keyword and click search button which will display top trending video for the keyword using YouTube Data API and also there is a button to translate the keyword to any of the languages (Chinese/Hindi/Arabic/Telugu) using Yandex Translate API.
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/WF%20home.jpg">
+<h4>2. Create Login using OAuth 2.0 Social Login</h4>
+• Initially this application contains a home page where the user can either login/register.
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/welcome.jpg">
+• In Login Page the user can either Login or Register(if he is a new User).
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/Login.jpg">
+• User can Login by giving UserName and Password from where user will be redirected to Home Page.
+• If user has not entered any of the mandatory details then validation will be thrown, blocking him to proceed further to Home page.
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/LoginValidation.jpg">
+• If user is a new user then all the mandatory details under registration form has to be entered to proceed further to Home page.
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/RegistrationValidation.jpg">
+
