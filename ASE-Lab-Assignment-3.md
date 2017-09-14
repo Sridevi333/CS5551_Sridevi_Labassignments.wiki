@@ -72,7 +72,6 @@ Apart from the above ways to validate user, user can also redirect to applicatio
 <br>
 <br>
 <h4>3. Create a MashUp Application:</h4>
-<br>
 Once the user is logged in successfully user will be redirected to home page.
 • The two API's that are used here to perform Mashup are <b>YouTube Data API</b> and <b>Yandex translate API.</b>
 <br>
@@ -90,7 +89,8 @@ Once the user is logged in successfully user will be redirected to home page.
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/search.jpg">
 <br>
 <br>
-• And this application converts the keyword text to any of the languages(Chinese/Hindi/Arabic/Telugu) using <b>Yandex Translate API.<br>
+• And this application converts the keyword text to any of the languages(Chinese/Hindi/Arabic/Telugu) using <b>Yandex Translate API.<b>
+<br>
 • In home page there is a dropdown list to select a language to which user wants to convert the text and then click translate button.<br>
 • This information is sent to Yandex Translate API and the text obtained from Json file is fetched and displayed on screen.<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/langchoose.jpg">
