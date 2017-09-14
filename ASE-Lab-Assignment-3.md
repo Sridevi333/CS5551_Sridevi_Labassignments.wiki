@@ -47,4 +47,66 @@ This is the wireframe for home page in which user can enter a search keyword and
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/RegistrationValidation.jpg">
 <br>
 <br>
+<h4>OAuth2.0 Social Logins</h4>
+Apart from the above ways to validate user, user can also redirect to application using Social Logins such as Google and Facebook.
+<br>
+• To do so initially developer account is created for both facebook and google plus where a client_id, app_id and secret_key will be generated.
+<br>
+• These ids are appended in Google API and Facebook API URL which used in implementing social login.
+<br>
+• Also the redirect URL is specified, which is the destination page that is redirected once the user is logged in successfully.
+<br>
+• In Login Page on clicking Google Plus button, the google login page will pop-up to the user where user has to enter email id and password for successful login.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/googleplus.jpg">
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/googleplus2.jpg">
+<br>
+<br>
+• In Login Page on clicking Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/facebook.jpg">
+<br>
+<br>
+<h4>3. Create a MashUp Application:</h4>
+<br>
+Once the user is logged in successfully user will be redirected to home page.
+• The two API's that are used here to perform Mashup are <b>YouTube Data API</b> and <b>Yandex translate API.</b>
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/home.jpg">
+<br>
+<br>
+• This application helps in searching top tending videos based on the search keyword using <b>YouTube Data API.</b>
+<br>
+• In home page there is a label to enter search keyword of video, user is interested in and then click search button.
+<br>
+• This information is sent to the YouTube Data API which checks the videos that are related to search keyword using search.list() method and returns the top trending video.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/search.jpg">
+<br>
+<br>
+• And this application converts the keyword text to any of the languages(Chinese/Hindi/Arabic/Telugu) using <b>Yandex Translate API.<br>
+• In home page there is a dropdown list to select a language to which user wants to convert the text and then click translate button.<br>
+• This information is sent to Yandex Translate API and the text obtained from Json file is fetched and displayed on screen.<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/langchoose.jpg">
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/ChineseLang.jpg">
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/langchoose2.jpg">
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/TeluguLang.jpg">
+<br>
+<br>
+• The code quality of the scripts is performed in JSLint.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/Jslint.jpg">
 
