@@ -4,8 +4,8 @@
 The main aim of this tutorial is to allow user to access application with Social logins (Facebook,  Google, Twitter etc.) by using OAuth 2.0 Service. Also to develop a Mashup application using two Web Services.
 
 <h4><u>APIs Used:<u></h4>
-<h4>Social Login:</h4>OAuth 2.0, Google API, Facebook API
-<h4>Mash Up:</h4> YouTube Data API , Yandex Translate API
+<b>Social Login:</b>OAuth 2.0, Google API, Facebook API
+<b>Mash Up:</b> YouTube Data API , Yandex Translate API
 
 <h4><u>Languages/Software Used:</u></h4>
 WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, JLint, Bootstrap.
@@ -54,7 +54,7 @@ Apart from the above ways to validate user, user can also redirect to applicatio
 • To do so initially developer account is created for both facebook and google plus where a client_id, app_id and secret_key will be generated.
 <br>
 <br>
-• These ids are appended in Google API and Facebook API URL which used in implementing social login.
+• These ids are appended in Google API and Facebook API URL which are used in implementing social login.
 <br>
 <br>
 • Also the redirect URL is specified, which is the destination page that is redirected once the user is logged in successfully.
