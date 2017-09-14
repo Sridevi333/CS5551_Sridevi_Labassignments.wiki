@@ -22,12 +22,29 @@ This is the wireframe for home page in which user can enter a search keyword and
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/WF%20home.jpg">
 <h4>2. Create Login using OAuth 2.0 Social Login</h4>
 • Initially this application contains a home page where the user can either login/register.
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/welcome.jpg">
+<br>
+<br>
 • In Login Page the user can either Login or Register(if he is a new User).
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/Login.jpg">
+<br>
+<br>
 • User can Login by giving UserName and Password from where user will be redirected to Home Page.
+<br>
 • If user has not entered any of the mandatory details then validation will be thrown, blocking him to proceed further to Home page.
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/LoginValidation.jpg">
+<br>
+<br>
 • If user is a new user then all the mandatory details under registration form has to be entered to proceed further to Home page.
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/RegistrationValidation.jpg">
+<br>
+<br>
 
