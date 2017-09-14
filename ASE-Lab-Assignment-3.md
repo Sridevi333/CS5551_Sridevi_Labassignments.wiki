@@ -5,6 +5,7 @@ The main aim of this tutorial is to allow user to access application with Social
 
 <h4><u>APIs Used:<u></h4>
 <b>Social Login:</b>OAuth 2.0, Google API, Facebook API
+<br>
 <b>Mash Up:</b> YouTube Data API , Yandex Translate API
 
 <h4><u>Languages/Software Used:</u></h4>
