@@ -76,6 +76,8 @@ Apart from the above ways to validate user, user can also redirect to applicatio
 <br>
 <h4>3. Create a MashUp Application:</h4>
 Once the user is logged in successfully user will be redirected to home page.
+<br>
+<br>
 • The two API's that are used here to perform Mashup are <b>YouTube Data API</b> and <b>Yandex translate API.</b>
 <br>
 <br>
@@ -84,7 +86,9 @@ Once the user is logged in successfully user will be redirected to home page.
 <br>
 • This application helps in searching top tending videos based on the search keyword using <b>YouTube Data API.</b>
 <br>
+<br>
 • In home page there is a label to enter search keyword of video, user is interested in and then click search button.
+<br>
 <br>
 • This information is sent to the YouTube Data API which checks the videos that are related to search keyword using search.list() method and returns the top trending video.
 <br>
@@ -94,7 +98,9 @@ Once the user is logged in successfully user will be redirected to home page.
 <br>
 • And this application converts the keyword text to any of the languages(Chinese/Hindi/Arabic/Telugu) using <b>Yandex Translate API.</b>
 <br>
+<br>
 • In home page there is a dropdown list to select a language to which user wants to convert the text and then click translate button.
+<br>
 <br>
 • This information is sent to Yandex Translate API and the text obtained from Json file is fetched and displayed on screen.
 <br>
