@@ -50,6 +50,7 @@ This is the wireframe for home page in which user can enter a search keyword and
 <h4>OAuth2.0 Social Logins</h4>
 Apart from the above ways to validate user, user can also redirect to application using Social Logins such as Google and Facebook.
 <br>
+<br>
 • To do so initially developer account is created for both facebook and google plus where a client_id, app_id and secret_key will be generated.
 <br>
 <br>
@@ -72,7 +73,6 @@ Apart from the above ways to validate user, user can also redirect to applicatio
 <br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/facebook.jpg">
-<br>
 <br>
 <h4>3. Create a MashUp Application:</h4>
 Once the user is logged in successfully user will be redirected to home page.
@@ -97,6 +97,7 @@ Once the user is logged in successfully user will be redirected to home page.
 • In home page there is a dropdown list to select a language to which user wants to convert the text and then click translate button.
 <br>
 • This information is sent to Yandex Translate API and the text obtained from Json file is fetched and displayed on screen.
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%203/Documentation/Images/langchoose.jpg">
 <br>
