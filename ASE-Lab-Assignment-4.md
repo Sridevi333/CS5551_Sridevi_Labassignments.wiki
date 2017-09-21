@@ -1,6 +1,6 @@
 <h1 align="center">LAB ASSIGNMENT 3</h1>
 
-<h4>Objective :</h4>
+<h4><u>Objective :<u></h4>
 The main objective of this assignment is to develop a native android application using android studio. The application must have a sign up and login page which allows users to access application with Social logins (Facebook, Google, Twitter etc.) by using OAuth 2.0 Service. Successful login must take the user to the application interaction page.
 
 <h4><u>API/Software Used:</u></h4>
@@ -51,11 +51,12 @@ If user has entered invalid username or password then Login will be failed, bloc
 <br>
 <br>
 <h4>OAuth2.0 Social Login</h4>
-Apart from the above way to validate user, user can also redirect to application using Social Login such as Facebook. 
+Apart from the above way to validate user, user can also redirect to application using Social Login such as Facebook.
+<br> 
 • To do so initially developer account is created for facebook where app_id and secret_key are generated. 
-
+<br>
 • This id is appended in Facebook API URL which is then used in implementing social login. 
-
+<br>
 • Also the redirect URL is specified, which is the destination page that is redirected once the user is logged in successfully. 
 <br>
 In Login Page on clicking Continue with Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login. 
