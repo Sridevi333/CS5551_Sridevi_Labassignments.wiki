@@ -1,4 +1,4 @@
-<h1 align="center">LAB ASSIGNMENT 3</h1>
+<h1 align="center">LAB ASSIGNMENT 4</h1>
 
 <h4><u>Objective :<u></h4>
 The main objective of this assignment is to develop a native android application using android studio. This application must have a sign up and login pages, which allows users to access application along with Social logins (Facebook, Google, Twitter etc.) by using OAuth 2.0 Service. Successful login must take the user to the application interaction page.
