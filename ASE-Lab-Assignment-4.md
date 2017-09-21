@@ -31,7 +31,8 @@ This is the wireframe for home page in which user can enter the text and click s
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/WFHome.jpg">
 <br>
 <h4>TextToSpeech Application</h4>
-Below are the screenshots for android application
+Below are the screenshots for android application.
+<br>
 In the menu, app looks like
 <br>
 <br>
