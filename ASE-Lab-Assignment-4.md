@@ -53,11 +53,15 @@ If user has entered invalid username or password then Login will be failed, bloc
 <h4>OAuth2.0 Social Login</h4>
 Apart from the above way to validate user, user can also redirect to application using Social Login such as Facebook.
 <br> 
+<br>
 • To do so initially developer account is created for facebook where app_id and secret_key are generated. 
+<br>
 <br>
 • This id is appended in Facebook API URL which is then used in implementing social login. 
 <br>
+<br>
 • Also the redirect URL is specified, which is the destination page that is redirected once the user is logged in successfully. 
+<br>
 <br>
 In Login Page on clicking Continue with Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login. 
 <br>
