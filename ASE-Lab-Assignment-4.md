@@ -6,7 +6,7 @@ The main objective of this assignment is to develop a native android application
 <h4><u>API/Software Used:</u></h4>
 Android Studio, Java, Google Text to Voice API 
 
-<h4>App Description:</h4>
+<h4><u>App Description:</u></h4>
 This android application is about converting text to speech using ** Google Text to Voice API **.
 
 <h4>Wireframes for login, Register and home pages:</h4>
@@ -33,15 +33,22 @@ This is the wireframe for home page in which user can enter the text and click s
 <h4>TextToSpeech Application</h4>
 Below are the screenshots for android application
 In the menu, app looks like
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/mobilehome.jpg">
+<br>
 <br>
 Once TextToSpeech app is opened the user is prompted with Login page where user has to enter username and password for successful login.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/Login.jpg">
+<br>
 <br>
 If user has entered invalid username or password then Login will be failed, blocking user to proceed further to Home page. 
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/loginValidation.jpg">
+<br>
 <br>
 <h4>OAuth2.0 Social Login</h4>
 Apart from the above way to validate user, user can also redirect to application using Social Login such as Facebook. 
@@ -52,22 +59,35 @@ Apart from the above way to validate user, user can also redirect to application
 • Also the redirect URL is specified, which is the destination page that is redirected once the user is logged in successfully. 
 <br>
 In Login Page on clicking Continue with Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login. 
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/Fblogin.jpg">
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/FBcredentials.jpg">
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/FBconfirmlogin.jpg">
+<br>
 <br>
 If user is a new user then user can click on “Not yet a member? Register here” button to register by providing respective details.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/register.jpg">
 <br>
+<br>
 After registering user will be redirected to home page where user can enter the text to convert the text to speech.
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/home.jpg">
+<br>
 <br>
 Home page as two buttons speak and stop. On clicking on speak button user can hear the converted speech. To stop the speech user can click on stop button.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%204/Documentation/Images/TextToSpeech.jpg">
+<br>
+<br>
 Also logout button is available for navigating to login page. 
 
 
