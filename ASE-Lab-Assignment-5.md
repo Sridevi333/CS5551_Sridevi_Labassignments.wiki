@@ -31,7 +31,7 @@ Below are the wireframes for application
 <br><br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%205/Documentation/Images/home.jpg">
 <br><br>
-If user clicks on this button he will be asked to select a photo from gallery.
+• If user clicks on this button he will be asked to select a photo from gallery.
 <br><br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%205/Documentation/Images/gallery.jpg">
 <br><br>
