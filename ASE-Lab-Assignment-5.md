@@ -17,10 +17,15 @@ Below are the wireframes for application
 <h4>Product Finder Application</h4>
 <br>
 • The application can be launched on clicking on the app icon in our phone. The user must give permissions to allow the app to access his photos, whenever the popup indicating the same comes up.
+<br>
 • In the home page the user is given an option to Upload Image, if user clicks on this button he will be asked to select a photo from gallery.
-• Once the image is uploaded successfully, then application uses Clarifai API and retrieves all the information about the image and displays it in the form of a list.  
+<br>
+• Once the image is uploaded successfully, then application uses Clarifai API and retrieves all the information about the image and displays it in the form of a list. 
+<br> 
 • And in the bottom of the page there is a button to get the product details. Once the user clicks on it user will be redirect to a new page.
+<br>
 • And the application uses ebay Finding API and retrieves all the information about the product and displays it in the form of a list. 
+<br>
 
 
 
