@@ -19,7 +19,8 @@ This application is used for searching restaurants at a user-provided location. 
 <h4><u>Wireframes:</u></h4>
 These are the wireframes for the login page, register page and home page used in the  application.
 <br>
-<img src="Lab Assignment 6/Documentation/Images/Mobilewireframe.jpg">
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/0f7cbbd2fb014e057fc7b45815f9e3f485aff07b/Lab%20Assignment%206/Documentation/Images/Mobilewireframe.jpg">
+
 
 
 
