@@ -14,7 +14,7 @@ Ionic, WebStorm, Karma, Jasmine, Brackets, Angular JS, HTML, CSS
 Foursquare API, uClassify API
 <br>
 <h4><u>Application Description:</u></h4>
-This application is used for searching restaurants at a user-provided location. The application returns the top 5 restaurants according to selected interest(eg: Indian, Italian). Users can also view the reviews for restaurants. This application contains mainly Login, Registration and Home Pages where user can search for restaurants. The in-detail view of application is explained below. 
+This application is used for searching restaurants at a user-provided location. The application returns the top 5 restaurants according to selected interest(eg: Indian, Italian). Users can also view the reviews for restaurants. This application contains mainly Login, Registration and Home Page where user can search for restaurants. The in-detail view of application is explained below. 
 <br>
 <h4><u>Wireframes:</u></h4>
 These are the wireframes for the login page, register page and home page used in the  application.
