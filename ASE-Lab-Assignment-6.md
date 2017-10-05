@@ -29,6 +29,7 @@ Application consists of login page, user can either login and new users are supp
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webLogin.png">
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webRegister.png">
 <br>
 <h4>Android View:</h4>
@@ -63,7 +64,7 @@ Application consists of login page, user can either login and new users are supp
 • Then user can select the restaurants and can view the reviews.
 <br>
 <br>
-• This information is retrieved using sentimental uclassify API.
+• Reviews information is retrieved using sentimental uclassify API.
 <br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webOutput.png">
