@@ -29,10 +29,21 @@ Application consists of login page, user can either login and new users are supp
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webLogin.png">
 <br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webRegister.png">
 <br>
 <h4>Android View:</h4>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileLogin.png">
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileRegister.png">
+<br>
+• Once the user is logged in successfully user will be redirected to home page.
+<br>
+• The two API's that are used here to perform Mashup are Foursquare API and uClassify API.  
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webHome.png">
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileHome.png">
+
 
 
 
