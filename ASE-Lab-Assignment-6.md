@@ -34,16 +34,48 @@ Application consists of login page, user can either login and new users are supp
 <h4>Android View:</h4>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileLogin.png">
+<br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileRegister.png">
+<br>
 <br>
 • Once the user is logged in successfully user will be redirected to home page.
 <br>
+<br>
 • The two API's that are used here to perform Mashup are Foursquare API and uClassify API.  
+<br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webHome.png">
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileHome.png">
-
+<br>
+<br>
+• In home page there is a label to enter location and select the interested food.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webInterest.png">
+<br>
+<br>
+• On clicking ‘Go’ button, information is sent to the Foursquare API which returns the top five restaurants based on search criteria.
+<br>
+<br>
+• Then user can select the restaurants and can view the reviews.
+<br>
+<br>
+• This information is retrieved using sentimental uclassify API.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webOutput.png">
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileOutput.png">
+<br>
+<br>
+• The below are few test cases that are executed on the application using Karma.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/TestCases.jpg">
 
 
 
