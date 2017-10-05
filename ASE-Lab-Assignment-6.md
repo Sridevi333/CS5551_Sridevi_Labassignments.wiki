@@ -19,7 +19,21 @@ This application is used for searching restaurants at a user-provided location. 
 <h4><u>Wireframes:</u></h4>
 These are the wireframes for the login page, register page and home page used in the  application.
 <br>
+<br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/0f7cbbd2fb014e057fc7b45815f9e3f485aff07b/Lab%20Assignment%206/Documentation/Images/Mobilewireframe.jpg">
+<br>
+<br>
+<h4>WebView:</h4>
+Application consists of login page, user can either login and new users are suppose to register by clicking register button.
+<br>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/webLogin.png">
+<br>
+<br>
+<h4>Android View:</h4>
+<br>
+<img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%206/Documentation/Images/mobileLogin.png">
+
 
 
 
