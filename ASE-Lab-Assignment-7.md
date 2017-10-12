@@ -9,7 +9,8 @@ Brackets,Ionic,Angular JS,YSLOW,Firebase
 <h4><u>Plugins Used</u></h4> - Facebook ($cordovaFacebook)
 <br>
 <h4><u>Application Description</u></h4>
-This application is used for searching restaurants at a user-provided location. The application returns the top 5 restaurants according to selected interest (eg: Indian, Italian). Users can also view the reviews for restaurants. This application contains mainly Login, Registration and Home Page where user can search for restaurants. The in-detail view of application is explained below. 
+This application is used for searching restaurants at a user-provided location. The application returns the top 5 restaurants according to selected interest (eg: Indian, Italian). Users can also view the reviews for restaurants. This application contains mainly Login, Registration and Home Page where user can search for restaurants.
+<br>
 <br>
 The below is the login page, where email id and password is mandatory. If both the details are entered then the details are checked in Firebase and allows the users to login.	
 <br>
@@ -50,5 +51,7 @@ The below is the screen shot for the application.
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%207/Documentation/Images/Yslow.png">
 <br>
+<br>
+Click here for <a href="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/tree/master/Lab%20Assignment%207/Source/Lab%207">Source Code</a>
 
 
