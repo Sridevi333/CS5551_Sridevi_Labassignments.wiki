@@ -21,7 +21,7 @@ The below is the login page, where email id and password is mandatory. If both t
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%207/Documentation/Images/Authentication.png">
 <br>
 <br>
-In Login Page on clicking Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login. 
+In Login Page cordova facebook plugin is implemented. On clicking Facebook button, facebook login page will pop-up to the user where user has to enter email id and password for successful login. 
 <br>
 <br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%207/Documentation/Images/FBcredentials.png">
