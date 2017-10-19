@@ -19,7 +19,7 @@ Below are the wireframe for application
 <br><br> 
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%208/Documentation/Images/wireframes.jpg">
 <h4><u>Implementation of REST Services</u></h4>
-Implemented two Rest Services Speech to text API and Alchemy Sentiment API. In this application user’s speech is recorded and converted to text using Speech to text API when we click on the microphone button. After recording the speech by clicking on the button "Click for Sentiment Analysis" details of sentiment analysis is retrieved using Alchemy API. 
+Implemented two Rest Services, Speech to text API and Alchemy Sentiment API. In this application user’s speech is recorded and converted to text using Speech to text API, when we click on the microphone button. After recording the speech, by clicking on the button "Click for Sentiment Analysis" details of sentiment analysis is retrieved using Alchemy API. 
 <br><br>
 <b>Server.js file runs at http://127.0.0.1:8081. After running both the client.js and server.js home page opens.</b>
 <br>
@@ -36,7 +36,8 @@ Implemented two Rest Services Speech to text API and Alchemy Sentiment API. In t
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%208/Documentation/Images/result2.png">
 <br>
 <br>
-This web service Alchemy Sentiment API is useful for our project <b>Attendance & Feedback Portal</b. to perform sentimental Analysis on the feedback given by the students.
+• This web service Alchemy Sentiment API is useful for our project <b>Attendance & Feedback Portal</b> to perform sentimental Analysis on the feedback given by the students.
+
 
 
 
