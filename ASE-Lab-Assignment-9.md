@@ -4,8 +4,8 @@ The main aim of this tutorial is to
 <br><br>
 1. Create REST services for CRUD operation in MongoDB for a use case.<br>
 2. Use this REST services and create Web Application which should have following features:<br>
-&nbsp;&nbsp;•	Page display the details according to selected use case<br>
-&nbsp;&nbsp;•	Provide options for update or delete data<br>
+&nbsp;&nbsp;&nbsp;&nbsp;•	Page display the details according to selected use case<br>
+&nbsp;&nbsp;&nbsp;&nbsp;•	Provide options for update or delete data<br>
 
 <h4><u>MongoDB CRUD Operation</u></h4>
 CRUD stands for create, read, update, and delete. These terms are the foundation for all interactions with the database.  MongoDB is a free and open-source cross-platform document-oriented database program. MongoDB uses JSON-like documents with schemas.
