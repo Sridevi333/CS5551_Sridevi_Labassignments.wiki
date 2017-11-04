@@ -41,7 +41,7 @@ Below are the screenshots for the application
 <br><br>
 <a href="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/tree/master/Lab%20Assignment%2010/Source">Source code link</a>
 <br><br>
-<a href="https://protected-badlands-23245.herokuapp.com/">Below is the link for the deployed application in heroku</a>
+<a href="https://protected-badlands-23245.herokuapp.com/">Link for the deployed application in heroku</a>
 
  
 
