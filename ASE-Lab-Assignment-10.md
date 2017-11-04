@@ -39,9 +39,9 @@ Below are the screenshots for the application
 <br><br>
 <img src="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/blob/master/Lab%20Assignment%2010/Documentation/sentiment%20analysis.png">
 <br><br>
-Source code link:<a href="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/tree/master/Lab%20Assignment%2010/Source"></a>
+Source code link:<a href="https://github.com/Sridevi333/CS5551_Sridevi_Labassignments/tree/master/Lab%20Assignment%2010/Source"/>
 Below is the link for the deployed application in heroku
-<a href="https://protected-badlands-23245.herokuapp.com/"></a>
+<a href="https://protected-badlands-23245.herokuapp.com/"/>
 
  
 
