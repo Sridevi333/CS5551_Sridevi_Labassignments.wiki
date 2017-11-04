@@ -4,8 +4,6 @@ The main aim of this assignment is to
 <br><br>
 1. Create arestapplication and deploy it on smart watch emulator.<br>
 2)Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure also share the link in the wiki page.
-<br><br>
-
 <h4><u>Software/Tools Used</u></h4>
 Android Studio, Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
 <br><br>
